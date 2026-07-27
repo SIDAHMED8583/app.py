@@ -2,5 +2,3 @@ streamlit
 pymupdf
 python-docx
 pandas
-stripe
-python-dotenv
